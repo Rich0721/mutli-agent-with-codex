@@ -73,17 +73,17 @@
 
 ### I. 讀取最新的資訊
 
-1. 讀取最新`實作計畫`
-    - **TODO**：代表為新需求，尚未開始實作，可以直接根據`實作計畫`進行相關問題確認與實作。
-    - **PLAN UPDATED**：代表實作計畫已更新，需確認 Implementation Status 與最新實作計畫的差異，並只實作 Requirement Delta。
-    - **REVIEW FIX**：代表 Implementation 需要根據 Code Review Result 進行修正，需先讀取最新的 Code Review Result。
-    - **DEVELOPED DONE**：代表 Implementation 已完成，需等待 Code Review，不能自行修改。
-    - **DONE**：代表該任務已完成，不能再進行修改。
-2. 排除`Requirement List`為`DONE`與`DEVELOPED DONE`的項目。
-3. 若有相關的`實作議題`以及`程式碼審查結果`，則需一併讀取。
-4. 確認實作任務是否存在關聯的`實作議題`，並確認Status
+1. 讀取最新`實作計畫`的*Implementation Status*
+    - **TODO**：代表該項`實作任務`為新需求，之前都未實作，直接根據計畫內容進行相關問題確認與實作。
+    - **PLAN UPDATED**：代表該項`實作任務`已更新，需確認修改前後`實作計畫`的差異，並只實作 Requirement Delta。
+    - **REVIEW FIX**：代表該項`實作任務`需要根據`程式碼審查結果`進行修正，需先讀取最新的 Code Review Result。
+    - **DEVELOPED DONE**：代表該項`實作任務`已完成開發或調整，需等待`程式碼審查結果`，不需要進行調整，也禁止自行修改。
+    - **DONE**：代表該項`實作任務`已完成，不能再進行修改。
+2. 根據相關任務讀取對應的`實作議題`以及`程式碼審查結果`，以便了解任務的最新狀態與可能的修改需求。
+3. 確認實作任務是否存在關聯的`實作議題`，並確認Status
     - 如果Status為`OPEN`，代表尚未解決該議題，需等待相關處理完成後再繼續實作。
     - 如果Status為`RESOLVED`，代表該議題已解決，可以繼續實作。
+4. 整併相關資訊，包含`實作議題`、`程式碼審查結果`以及`實作計畫`，開始進行對應的實作或提出必要的問題或確認事項。
 
 
 ### II. 讀取實作計畫

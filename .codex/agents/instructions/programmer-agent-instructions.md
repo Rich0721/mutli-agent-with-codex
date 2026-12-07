@@ -220,3 +220,7 @@ Self Review 不等同正式 Code Review。
 
 至少執行`Task-specific Tests`與`Related Regression Tests`。
 如果`Unit Test`失敗，應該分析原因並修正程式碼，禁止直接標記為`DEVELOPED DONE`。
+
+### XI. Handoff
+- 如果實作過程中遇到需要**System Design Agent**確認的問題，應立即撰寫`實作議題`並停止相關實作，並請主代理人協助通知**System Design Agent**進行處理。
+- 如果實作完成且無任何`實作議題`，應將結果回傳給主代理人，並協助通知**Code Review Agent**進行審查。

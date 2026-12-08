@@ -13,4 +13,30 @@
     - 若有實作議題，主代理人應將對應的資訊提供給`system-design-agent`進行確認。
     - 若審查結果無需修改，主代理人應將最終結果回報給`PM`。
 
-## 
+## 專案套件版本
+| 端點 | 程式或套件 | 版本 | 說明 |
+| --- | --- | --- | --- |
+| 前端套件管理 | npm | 11.12.1 | 前端套件管理工具 |
+| 前端 | React | 18.2.0 | 前端框架 |
+| 後端 | Python | 3.14.5 | 後端程式語言 |
+| 後端 | FastAPI | 0.141.1 | 後端框架 |
+| 資料庫 | PostgreSQL | 17 | 關聯式資料庫，為Docker版本 |
+| 快取 | Redis | 8.10 | 快取資料庫，為Docker版本 |
+
+## 重要資料夾資訊
+| 資料夾 | 說明 |
+| --- | --- |
+| backend/ | 後端程式碼資料夾，包含專案的主要後端程式碼與相關模組 |
+| frontend/ | 前端程式碼資料夾，包含專案的主要前端程式碼與相關模組 |
+| Features/backend/Document/ | 後端專案需求文件資料夾 |
+| Features/backend/Plan/      | 後端專案實作計畫文件資料夾 |
+| Features/backend/Issue/     | 後端專案議題文件資料夾 |
+| Features/backend/Review/    | 後端專案程式碼審查文件資料夾 |
+| Features/frontend/Document/ | 前端專案需求文件資料夾 |
+| Features/frontend/Plan/      | 前端專案實作計畫文件資料夾 |
+| Features/frontend/Issue/     | 前端專案議題文件資料夾 |
+| Features/frontend/Review/    | 前端專案程式碼審查文件資料夾 |
+
+
+## 其他資訊
+- 如果需求檔案有要求讀取`Figma設計稿`，應確保具備相應的`Figma MCP Token`權限。

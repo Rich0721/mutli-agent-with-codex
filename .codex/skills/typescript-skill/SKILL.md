@@ -3,7 +3,7 @@ name: typescript-skill
 description: 使用TypeScript進行程式開發的技能與規範
 ---
 
-# TypeScript Code Standards
+# TypeScript Code Standard
 
 這個文件主要規範使用**TypeScript**當作開發程式語言時，需要遵循的程式碼標準規範。
 

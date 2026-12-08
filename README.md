@@ -1,1 +1,11 @@
-"# mutli-agent-with-codex" 
+# mutli-agent-with-codex
+
+## 專案套件版本
+| 端點 | 程式或套件 | 版本 | 說明 |
+| --- | --- | --- | --- |
+| 前端套件管理 | npm | 11.12.1 | 前端套件管理工具 |
+| 前端 | React | 18.2.0 | 前端框架 |
+| 後端 | Python | 3.14.5 | 後端程式語言 |
+| 後端 | FastAPI | 0.141.1 | 後端框架 |
+| 資料庫 | PostgreSQL | 17 | 關聯式資料庫，為Docker版本 |
+| 快取 | Redis | 8.10 | 快取資料庫，為Docker版本 |
